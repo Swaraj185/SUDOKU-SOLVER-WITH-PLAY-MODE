@@ -1,0 +1,55 @@
+# Ignore system files and directories
+AppData/
+.vscode/
+.anaconda/
+.conda/
+.continuum/
+.cursor/
+.bash_history
+.condarc
+.idlerc/
+.ipython/
+.jupyter/
+.matplotlib/
+.node_repl_history
+.streamlit/
+.gitconfig
+NTUSER.DAT*
+ntuser.dat*
+ntuser.ini
+
+# Ignore browser data
+AppData/Local/BraveSoftware/
+AppData/Local/Google/
+AppData/Local/Microsoft/
+AppData/Local/Mozilla/
+
+# Ignore other user directories
+Contacts/
+Desktop/
+Documents/
+Downloads/
+Favorites/
+Links/
+Music/
+Pictures/
+Saved Games/
+Searches/
+Videos/
+anaconda_projects/
+
+# Ignore temporary files
+*.tmp
+*.temp
+*.log
+*.cache
+
+# Ignore IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Ignore OS files
+Thumbs.db
+.DS_Store
